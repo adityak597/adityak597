@@ -1,16 +1,67 @@
-## Hi there 👋
+# Hi, I'm Aditya Anil Kulkarni 👋
 
-<!--
-**adityak597/adityak597** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Full Stack Developer | B.Tech Computer Science Engineering Student
 
-Here are some ideas to get you started:
+I'm a Computer Science Engineering student passionate about building web applications and learning new technologies. I enjoy exploring web development, solving problems, and working on real-world projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 👨‍💻 About Me
+
+- 🎓 B.Tech in Computer Science & Engineering
+- 💻 Interested in Full Stack Web Development
+- 🌱 Currently improving my React.js and Node.js skills
+- 🚀 Interested in building practical and useful applications
+- 📍 Maharashtra, India
+
+---
+
+### 🛠️ Technical Skills
+
+**Languages**
+- Python
+- JavaScript
+- HTML5
+- CSS3
+
+**Frontend**
+- React.js
+- Bootstrap
+- Redux
+
+**Backend**
+- Node.js
+- Express.js
+
+**Database**
+- MongoDB
+- MySQL
+
+**Tools & Technologies**
+- Git & GitHub
+- VS Code
+- Docker
+- Kubernetes
+
+---
+
+### 🚀 Projects
+
+**ServiceBuddy**
+- A service-related web application.
+- Developed as a practical web development project.
+
+**Colorectal Cancer Detection App**
+- Academic project focused on colorectal cancer detection.
+- Exploring machine learning and cloud technologies.
+
+---
+
+### 🤝 Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/aditya-kulkarni-dev
+- GitHub: https://github.com/adityak597
+
+---
+
+⭐ Thanks for visiting my profile!
